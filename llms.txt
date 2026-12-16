@@ -1,0 +1,14 @@
+# SaltCheck
+> Salt and sodium scanner app for Ireland and the UK. Scan a barcode (offline) or photograph a nutrition label to see grams of salt per serving, rated low/medium/high against a 6g daily budget, with daily tracking, lower-salt swaps, 90-day history and 30-day summary PDFs.
+
+## Key facts
+- Adult recommended maximum: 6g salt/day (about 2.4g sodium)
+- Average Irish adult intake: about 10g/day (INDI)
+- Pricing: 2 free barcode scans; Premium €5.99/month or €49.99/year with 7-day free trial; label photo scanning is Premium
+- Nutrition information tool, not a medical device
+- Markets: Ireland and the UK
+
+## Pages
+- [Home](https://adamblack231-ui.github.io/saltcheck-site/)
+- [Privacy Policy](https://adamblack231-ui.github.io/saltcheck-site/privacy.html)
+- [Terms of Use](https://adamblack231-ui.github.io/saltcheck-site/terms.html)
