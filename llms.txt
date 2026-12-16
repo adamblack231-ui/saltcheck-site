@@ -12,3 +12,8 @@
 - [Home](https://adamblack231-ui.github.io/saltcheck-site/)
 - [Privacy Policy](https://adamblack231-ui.github.io/saltcheck-site/privacy.html)
 - [Terms of Use](https://adamblack231-ui.github.io/saltcheck-site/terms.html)
+- [Science](https://adamblack231-ui.github.io/saltcheck-site/science.html)
+- [Sodium vs salt](https://adamblack231-ui.github.io/saltcheck-site/sodium-vs-salt.html)
+- [Salt in bread](https://adamblack231-ui.github.io/saltcheck-site/salt-in-bread.html)
+- [What 6g a day looks like](https://adamblack231-ui.github.io/saltcheck-site/6g-a-day.html)
+- [Compare](https://adamblack231-ui.github.io/saltcheck-site/compare.html)

@@ -11,12 +11,13 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23101010%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial%27 font-size=%2734%27 font-weight=%27800%27 fill=%27%23faf8f4%27 text-anchor=%27middle%27%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "SaltCheck", "url": "https://adamblack231-ui.github.io/saltcheck-site/", "email": "adamblack231@gmail.com", "areaServed": ["IE", "GB"]}, {"@type": "SoftwareApplication", "name": "SaltCheck", "applicationCategory": "HealthApplication", "operatingSystem": "iOS, Android", "description": "Salt and sodium scanner for Ireland and the UK. Scan barcodes offline or photograph labels to see salt per serving against a 6g daily budget, track your day and find lower-salt swaps.", "offers": [{"@type": "Offer", "price": "5.99", "priceCurrency": "EUR", "description": "Monthly subscription"}, {"@type": "Offer", "price": "49.99", "priceCurrency": "EUR", "description": "Annual subscription with 7-day free trial"}], "featureList": ["Offline barcode salt lookup", "Nutrition label photo scanning (OCR)", "Low/medium/high salt rating", "Daily salt budget tracking", "Lower-salt swaps", "90-day history", "30-day salt summary PDF"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much salt should I eat per day?", "acceptedAnswer": {"@type": "Answer", "text": "Adults should eat no more than 6g of salt per day, about one teaspoon, equal to roughly 2.4g of sodium. The average Irish adult consumes about 10g per day, nearly double the maximum."}}, {"@type": "Question", "name": "How does SaltCheck work?", "acceptedAnswer": {"@type": "Answer", "text": "Scan a product barcode for an offline lookup, or photograph a nutrition label for OCR reading. SaltCheck converts sodium and per-100g figures into grams of salt per serving, rates it low, medium or high against your daily budget, tracks your day, and suggests lower-salt swaps."}}, {"@type": "Question", "name": "Is SaltCheck a medical device?", "acceptedAnswer": {"@type": "Answer", "text": "No. SaltCheck is a nutrition information tool. It does not diagnose, treat or advise on medical conditions. If a healthcare professional has given you a sodium limit, follow their guidance and always check product labels."}}, {"@type": "Question", "name": "Does SaltCheck work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Barcode lookup works offline, including in shops with poor signal. Label photo scanning, account sync and subscription features require an internet connection."}}, {"@type": "Question", "name": "How much does SaltCheck cost?", "acceptedAnswer": {"@type": "Answer", "text": "Your first 2 barcode scans are free. SaltCheck Premium is \u20ac5.99 per month, or \u20ac49.99 per year with a 7-day free trial. Label photo scanning is included with Premium."}}, {"@type": "Question", "name": "Which countries does SaltCheck cover?", "acceptedAnswer": {"@type": "Answer", "text": "SaltCheck is built for Ireland and the UK, using products, retailers and labelling conventions for those markets."}}, {"@type": "Question", "name": "Can I export or delete my data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can export your data and delete your account from within the app. The Privacy Policy explains what is collected and why."}}, {"@type": "Question", "name": "Why is salt hidden in food?", "acceptedAnswer": {"@type": "Answer", "text": "Most salt is added during manufacturing, especially in processed meats, bread, soups and sauces. In Ireland those categories contribute about half of adult salt intake, before any salt is added in cooking or at the table."}}]}]}</script>
 <style>
 :root{--ink:#0d0d0d;--paper:#faf8f4;--muted:#5c574f;--line:#e4ded2;--accent:#b3402a;--card:#fff}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+body{font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 header{position:sticky;top:0;background:rgba(250,248,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
 .bar{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
@@ -24,7 +25,7 @@ header{position:sticky;top:0;background:rgba(250,248,244,.92);backdrop-filter:bl
 nav a{color:var(--muted);text-decoration:none;margin-left:24px;font-size:15px;font-weight:500}nav a:hover{color:var(--ink)}
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:84px 0 72px}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
-h1{font-size:64px;line-height:1.02;letter-spacing:-.035em;margin-bottom:20px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:64px;line-height:1.02;letter-spacing:-.035em;margin-bottom:20px}
 .lead{font-size:20px;color:var(--muted);max-width:540px;margin-bottom:30px}
 .lead strong{color:var(--ink)}
 .cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px;font-size:16px}
@@ -39,7 +40,7 @@ h1{font-size:64px;line-height:1.02;letter-spacing:-.035em;margin-bottom:20px}
 .sub{color:var(--muted);font-size:14px}
 .row{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:13px 0;font-size:15px}
 section{padding:64px 0}
-h2{font-size:40px;letter-spacing:-.03em;line-height:1.1;margin-bottom:14px;max-width:760px}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:40px;letter-spacing:-.03em;line-height:1.1;margin-bottom:14px;max-width:760px}
 .intro{color:var(--muted);font-size:18px;max-width:680px;margin-bottom:38px}
 .intro strong{color:var(--ink)}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -74,13 +75,15 @@ footer a{color:#c9c4ba;text-decoration:none;display:block;margin-top:8px;font-si
 footer .fine{margin-top:38px;font-size:13px;color:#8f8a80;max-width:680px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
+@media(prefers-color-scheme:dark){:root{--ink:#f5f1e8;--paper:#111110;--muted:#b8b2a6;--line:#2c2c2a;--card:#1a1a19}header{background:rgba(17,17,16,.92)}.cta{background:#f5f1e8;color:#111}.phone{background:#000}.screen{background:#faf8f4;color:#0d0d0d}th{background:#242422}}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(max-width:860px){.hero{grid-template-columns:1fr;padding:52px 0}h1{font-size:44px}h2{font-size:32px}.grid,.split,.stats{grid-template-columns:1fr}.dark{padding:34px 24px}nav a{margin-left:14px;font-size:14px}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <div class="logo">Salt<span>Check</span></div>
-<nav><a href="#problem">The problem</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="privacy.html">Privacy</a></nav>
+<nav><a href="#problem">The problem</a><a href="science.html">Science</a><a href="guides.html">Guides</a><a href="#pricing">Pricing</a><a href="support.html">Support</a></nav>
 </div></header>
 <main class="wrap">
 
@@ -89,8 +92,8 @@ footer .fine{margin-top:38px;font-size:13px;color:#8f8a80;max-width:680px}
 <div class="eyebrow">Salt &amp; sodium scanner · Ireland &amp; UK</div>
 <h1>You are probably eating nearly double the salt you should.</h1>
 <p class="lead">The maximum is <strong>6 grams a day</strong>. The average Irish adult eats about <strong>10</strong> — most of it hidden in food before it reaches the table. SaltCheck makes it visible: scan, see the number, stay within your day.</p>
-<a class="cta" href="#pricing">Start with 2 free scans</a>
-<span class="cta-note">Barcode lookup works offline. No label maths, ever.</span>
+<a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfQlHqYyr64Ctwg1sICi-EQWtZGNb76wMI4QfkSd5GZE70eyw/viewform?usp=header">Join the founding waitlist</a>
+<span class="cta-note">First 1,000 members: €29.99/year, locked for life. Standard price €49.99.</span>
 </div>
 <div class="phone"><div class="screen">
 <div class="app">Salt<span>Check</span></div>
@@ -158,6 +161,15 @@ footer .fine{margin-top:38px;font-size:13px;color:#8f8a80;max-width:680px}
 </div>
 </section>
 
+<section id="waitlist">
+<div class="dark">
+<div class="eyebrow">Founding members</div>
+<h2>€29.99 a year. Locked for as long as you stay.</h2>
+<p class="intro">The first <strong>1,000 members</strong> get Premium at €29.99/year instead of €49.99 — locked at that price for as long as the subscription continues. Join the waitlist and we email you once, at launch, with your founding offer. No spam, no newsletter you did not ask for.</p>
+<a class="cta" style="background:#faf8f4;color:#0d0d0d" href="https://docs.google.com/forms/d/e/1FAIpQLSfQlHqYyr64Ctwg1sICi-EQWtZGNb76wMI4QfkSd5GZE70eyw/viewform?usp=header">Claim a founding place</a>
+</div>
+</section>
+
 <section class="faq">
 <h2>Questions, answered plainly</h2>
 <details><summary>How much salt should I eat per day?</summary><p>Adults should eat no more than 6g of salt per day, about one teaspoon, equal to roughly 2.4g of sodium. The average Irish adult consumes about 10g per day, nearly double the maximum.</p></details>
@@ -174,7 +186,7 @@ footer .fine{margin-top:38px;font-size:13px;color:#8f8a80;max-width:680px}
 <footer><div class="wrap">
 <div class="cols">
 <div><div class="logo">Salt<span style="color:#e0684f">Check</span></div><p style="margin-top:8px">Know your salt.</p></div>
-<div><strong style="color:#fff">Product</strong><a href="#problem">The problem</a><a href="#how">How it works</a><a href="#pricing">Pricing</a></div>
+<div><strong style="color:#fff">Product</strong><a href="science.html">Science</a><a href="guides.html">Guides</a><a href="compare.html">Compare</a><a href="changelog.html">Changelog</a></div><div><strong style="color:#fff">Company</strong><a href="about.html">About</a><a href="support.html">Support</a></div>
 <div><strong style="color:#fff">Legal</strong><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
 <div><strong style="color:#fff">Contact</strong><a href="mailto:adamblack231@gmail.com">adamblack231@gmail.com</a></div>
 </div>
